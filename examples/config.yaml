@@ -1,0 +1,31 @@
+# lazygcal configuration (~/.config/lazygcal/config.yaml)
+default_view: week       # month | week | day
+week_start: monday       # monday | sunday
+work_day_start_hour: 8
+work_day_end_hour: 20
+rows_per_hour: 3         # Fixed rows per hour (~45px at 15px/row)
+sidebar_width: 26        # Sidebar width in columns (24..=60; Ctrl+[ / Ctrl+] or < / >)
+use_24h: true
+enable_meet_api: true    # Request Google Meet API scopes for Gemini meeting notes
+enable_people_api: true    # Google People API: personal & other contacts (Gmail & Workspace)
+enable_directory_api: true # Google Workspace directory search (set false for personal @gmail.com)
+enable_rooms: true         # Workspace meeting rooms field in event editor (set false for personal @gmail.com)
+
+# Optional static meeting room list (merged with rooms seen in loaded calendars/events)
+rooms: []
+#  - email: room-id@resource.calendar.google.com
+#    name: Meeting Room A (8)
+
+# Optional overrides for OAuth2 files (defaults inside ~/.config/lazygcal/)
+# credentials_path: ~/.config/lazygcal/credentials.json
+# token_path: ~/.config/lazygcal/token.json
+
+# Additional colleague or shared calendars (also editable from the sidebar with 'a'/'x')
+extra_calendars: []
+#  - email: colleague@example.com
+#    label: Colleague
+#    color: "#8ab4f8"
+#    visible: true
+
+# Calendar IDs hidden by default
+disabled_calendars: []

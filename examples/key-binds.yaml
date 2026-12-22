@@ -1,0 +1,67 @@
+# lazygcal keybind configuration (~/.config/lazygcal/key-binds.yaml)
+# Each action accepts a single key string or a list of key strings.
+# Examples: "j", "H", "Ctrl+d", "Enter", "Esc", "Space", "gg"
+
+global:
+  quit: ["q", "Ctrl+c"]
+  help: ["?"]
+  refresh: ["r", "Ctrl+r"]
+  toggle_sidebar: ["b"]
+  shrink_sidebar: ["Ctrl+[", "<"]
+  grow_sidebar: ["Ctrl+]", ">"]
+  toggle_focus: ["Tab"]
+  view_month: ["1", "m"]
+  view_week: ["2", "w"]
+  view_day: ["3"]
+  jump_today: ["t"]
+  search: ["/"]
+  new_event: ["c", "a"]
+  switch_theme: ["T"]
+
+calendar:
+  move_left: ["h", "Left"]
+  move_right: ["l", "Right"]
+  move_down: ["j", "Down"]
+  move_up: ["k", "Up"]
+  prev_period: ["H", "["]
+  next_period: ["L", "]"]
+  next_event: ["n"]
+  prev_event: ["p"]
+  scroll_down: ["J", "Ctrl+e"]
+  scroll_up: ["K", "Ctrl+y"]
+  page_down: ["Ctrl+d"]
+  page_up: ["Ctrl+u"]
+  jump_top: ["gg"]
+  jump_bottom: ["G"]
+  open_detail: ["Enter"]
+  edit_event: ["e"]
+  delete_event: ["x", "D"]
+  toggle_multi_user_columns: ["v"]
+  edit_working_location: ["W"]
+
+sidebar:
+  move_down: ["j", "Down"]
+  move_up: ["k", "Up"]
+  toggle_calendar: ["Space", "Enter"]
+  add_user_calendar: ["a"]
+  remove_user_calendar: ["x", "d"]
+  focus_calendar: ["l", "Right", "Tab", "Esc"]
+
+detail:
+  close: ["Esc", "q"]
+  scroll_down: ["j", "Down"]
+  scroll_up: ["k", "Up"]
+  edit_event: ["e"]
+  delete_event: ["x", "D"]
+  join_meet: ["m"]
+  copy_meet: ["y"]
+  open_more_phones: ["P"]
+  copy_phone: ["p"]
+  toggle_gemini_notes: ["g"]
+  rsvp_yes: ["Y", "1"]
+  rsvp_no: ["N", "2"]
+  rsvp_maybe: ["M", "3"]
+  open_in_browser: ["o"]
+
+theme_picker:
+  preview: ["p", "Space"]

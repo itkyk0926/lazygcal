@@ -1,0 +1,46 @@
+# lazygcal theme configuration (~/.config/lazygcal/theme.yaml)
+# Available presets (kebab-case aliases like catppuccin-mocha are also accepted):
+#   google_dark, catppuccin_latte, catppuccin_frappe, catppuccin_macchiato,
+#   catppuccin_mocha, tokyo_night, dracula, nord, light
+preset: google_dark
+
+# Any field below can be overridden with:
+# - hex RGB: "#8ab4f8" (or "#fff")
+# - named ANSI color: "cyan", "dark_gray", "reset", etc.
+# - 256-color index: 39
+
+# background: "#131314"
+# surface: "#1e1f20"
+# popup_bg: "#1b1b1f"
+# text: "#e3e3e3"
+# text_muted: "#9aa0a6"
+# text_inverse: "#131314"
+# border: "#3c4043"
+# border_focused: "#8ab4f8"
+# grid_line: "#2d2f33"
+# grid_hour_label: "#8e918f"
+# accent: "#8ab4f8"
+# today_bg: "#1a73e8"
+# today_fg: "#ffffff"
+# selected_bg: "#28354a"
+# selected_fg: "#e8f0fe"
+# current_time_line: "#ea4335"
+# weekend_fg: "#f28b82"
+# other_month_fg: "#5f6368"
+# status_accepted: "#81c995"
+# status_declined: "#f28b82"
+# status_tentative: "#fdd663"
+# status_awaiting: "#9aa0a6"
+# meet_link: "#8ab4f8"
+# phone_link: "#8ab4f8"
+# gemini_accent: "#c58af9"
+# error: "#f28b82"
+# warning: "#fdd663"
+# success: "#81c995"
+# calendar_palette:
+#   - "#4f9de6"
+#   - "#33b679"
+#   - "#8e24aa"
+#   - "#e67c73"
+#   - "#f6bf26"
+#   - "#039be5"
